@@ -1,0 +1,5 @@
+{
+  "name": "血壓健康助手",
+  "description": "輸入血壓數值，顯示正常性並提供 AI 飲食建議",
+  "requestFramePermissions": []
+}
